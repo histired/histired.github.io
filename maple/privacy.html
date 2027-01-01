@@ -28,7 +28,7 @@
     agents (<code>calendarmcp.googleapis.com</code>).</li>
     <li><strong>Google Cloud usage figures</strong> (<code>monitoring.read</code>): Maple
     reads usage figures from Google Cloud Monitoring, read only, to tell the user how much of
-    their limits is used. They stay on this computer.</li>
+    their limits is used.</li>
   </ul>
   <p>Maple has no access to email.</p>
 
@@ -36,19 +36,16 @@
   <ul>
     <li>All processing happens on the user's own computer. The language model Maple uses
     runs locally; Google data is not sent to any AI service.</li>
-    <li>Discord: the user can text Maple through a private Discord bot that answers only them,
-    in one private channel of their own.
-    When they ask about their calendar there, the event details in her answer are posted in
-    that channel, and Discord stores that message under its own privacy policy.
-    When they ask there for one of their other AI chats to be given a message, Maple's
-    summary of that chat's reply is posted there too.
-    This is the only way Google data leaves the computer. It happens only at the user's own
-    request, and it can be switched off.</li>
+    <li>The user's phone: the user can write to Maple from a private app of their own, on
+    their own phone. What she answers there can include calendar details and the usage figures
+    above. These messages are encrypted on the computer and can only be read on that phone.
+    They pass through, and are kept on, the user's own home server, which cannot read them.
+    This is the only way Google data leaves the computer. It can be switched off.</li>
     <li>The sign-in token is stored only on that computer, in a file readable only by the
     user.</li>
     <li>Calendar details shown on screen, and a short local list of the reminders Maple has
     spoken, stay on that computer. They are not uploaded anywhere, apart from
-    what the user asks for on Discord, as described above.</li>
+    what Maple sends to the user's own phone, as described above.</li>
     <li>Google data is never sold, shared, or used for advertising.</li>
   </ul>
 
